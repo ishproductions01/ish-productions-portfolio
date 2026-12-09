@@ -2170,6 +2170,10 @@
 <div class="growth-services"><span>Paid Media</span><span>Creative Testing</span><span>Campaign Optimisation</span><span>Reporting</span></div>
 </article>
 </div>
+<aside class="influencer-policy" aria-labelledby="influencer-policy-title">
+<h3 id="influencer-policy-title">Influencer Collaborations</h3>
+<ul><li>Agency or client approaching influencer promotions paid or barter collaboration reels are shot by marketing team only</li><li>Influencer collaboration reels are considered under monthly reel and poster counts</li></ul>
+</aside>
 </div>
 </section>
 <section class="contact" id="contact">
@@ -2951,7 +2955,7 @@
   function warmFeatured(){
     var connection=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
     if(connection&&connection.saveData)return;
-    video.preload='auto';
+    video.preload='metadata';
     if(video.networkState===0&&video.readyState===0){try{video.load();}catch(_e){}}
   }
   if('IntersectionObserver' in window){
@@ -3008,6 +3012,16 @@
 .ish-intro button{position:absolute;right:max(20px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));border:1px solid rgba(238,242,241,.55);border-radius:100px;padding:12px 20px;background:rgba(2,6,11,.8);color:#eef2f1;cursor:pointer;font:600 13px Inter,Arial,sans-serif;min-height:44px}
 .ish-intro button:focus-visible{outline:2px solid #59b69f;outline-offset:4px}
 
+/* Phase 02.1: touch ownership, stable programmatic scrolling, collaboration notes. */
+#expertise .filtered-work .carousel.nested-track{overflow-x:hidden!important;touch-action:pan-y pinch-zoom!important;overscroll-behavior-x:contain;-webkit-overflow-scrolling:auto}
+#expertise .nested-track .nested-card,#expertise .nested-track .nested-header,#expertise .nested-track .nested-media{touch-action:pan-y pinch-zoom!important}
+#expertise .nested-track .nested-media video{pointer-events:none!important}
+#expertise .nested-track .nested-media img{-webkit-user-drag:none}
+.influencer-policy{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:24px 48px;margin-top:24px;padding:24px 0;border-top:1px solid rgba(142,177,193,.24);color:#c7d5dc}
+.influencer-policy h3{font-family:Inter,Arial,sans-serif;font-size:15px;line-height:1.4;font-weight:600;color:#e8eeee;margin:0}
+.influencer-policy ul{margin:0;padding-left:20px;display:grid;gap:12px;font-size:13px;line-height:1.6;max-width:70ch}
+.influencer-policy li::marker{color:#59b69f}
+@media(max-width:699px){.influencer-policy{grid-template-columns:1fr;gap:12px;padding:20px 0;margin-top:16px}.influencer-policy ul{font-size:13px}}
 </style>
 <script type="application/json" id="ish-media-manifest">{"images": [{"key": "architecture", "name": "Architecture", "group": "spaces", "files": ["assets/images/Architecture%201.jpeg", "assets/images/Architecture%202.jpeg", "assets/images/Architecture%203.jpeg", "assets/images/Architecture%204.jpeg", "assets/images/Architecture%205.jpeg", "assets/images/6.jpeg", "assets/images/Architecture%207.jpeg"]}, {"key": "interiors", "name": "Interiors", "group": "spaces", "files": ["assets/images/Interiors%201.jpeg", "assets/images/Interiors%202.jpeg", "assets/images/Interiors%203.jpeg", "assets/images/Interiors%204.jpeg", "assets/images/Interiors%205.jpeg", "assets/images/Interiors%206.jpeg", "assets/images/Interiors%207.jpeg"]}, {"key": "furniture", "name": "Furniture", "group": "spaces", "files": ["assets/images/Furniture%201.jpeg", "assets/images/Furniture%202.jpeg", "assets/images/Furniture%203.jpeg", "assets/images/Furniture%204.jpeg", "assets/images/Furniture%205.jpeg"]}, {"key": "hotels", "name": "Hotels & Resorts", "group": "hospitality", "files": ["assets/images/Hotels%20%26%20Resorts%201.jpeg", "assets/images/Hotels%20%26%20Resorts%202.jpeg", "assets/images/Hotels%20%26%20Resorts%203.jpeg", "assets/images/Hotels%20%26%20Resorts%204.JPG", "assets/images/Hotels%20%26%20Resorts%205.JPG", "assets/images/Hotels%20%26%20Resorts%206.jpeg", "assets/images/Hotels%20%26%20Resorts%207.JPG", "assets/images/Hotels%20%26%20Resorts%208.JPG", "assets/images/Hotels%20%26%20Resorts%209.JPG"]}, {"key": "restaurant", "name": "Restaurants & Cafes", "group": "hospitality", "files": ["assets/images/Restaurants%20%26%20Cafes%201.jpg", "assets/images/Restaurants%20%26%20Cafes%202.jpeg", "assets/images/Restaurants%20%26%20Cafes%203.jpeg"]}, {"key": "fashion", "name": "Fashion", "group": "brands", "files": ["assets/images/Fashion%201.png", "assets/images/Fashion%202.png", "assets/images/Fashion%203.png", "assets/images/Fashion%204.jpg", "assets/images/Fashion%205.jpg", "assets/images/Fashion%206.jpg", "assets/images/Fashion%207.JPG", "assets/images/Fashion%208.JPG", "assets/images/Fashion%209.JPG"]}], "videos": [{"key": "architecture", "name": "Architecture", "group": "spaces", "files": ["assets/videos/Architecture%201.mp4", "assets/videos/Architecture%202.mp4", "assets/videos/Architecture%203.mp4", "assets/videos/Architecture%204.mp4"]}, {"key": "interiors", "name": "Interiors", "group": "spaces", "files": ["assets/videos/Interiors%201.mp4", "assets/videos/Interiors%202.mp4", "assets/videos/Interiors%203.mp4", "assets/videos/Interiors%204.mp4", "assets/videos/Interiors%205.mp4"]}, {"key": "furniture", "name": "Furniture", "group": "spaces", "files": ["assets/videos/Furniture%201.mp4", "assets/videos/Furniture%202.mp4", "assets/videos/Furniture%203.mp4"]}, {"key": "hotels", "name": "Hotels & Resorts", "group": "hospitality", "files": ["assets/videos/Hotels%20%26%20Resorts%201.mp4", "assets/videos/Hotels%20%26%20Resorts%202.mp4", "assets/videos/Hotels%20%26%20Resorts%203.mp4", "assets/videos/Hotels%20%26%20Resorts%204.mp4", "assets/videos/Hotels%20%26%20Resorts%205.mp4", "assets/videos/Hotels%20%26%20Resorts%206.mp4"]}, {"key": "restaurant", "name": "Restaurants & Cafes", "group": "hospitality", "files": ["assets/videos/restaurants-cafes-1.mp4", "assets/videos/restaurants-cafes-2.mp4"]}, {"key": "events", "name": "Events", "group": "hospitality", "files": ["assets/videos/Events%201.mp4", "assets/videos/Events%202.mp4"]}, {"key": "fashion", "name": "Fashion", "group": "brands", "files": ["assets/videos/Fashion%201.mp4", "assets/videos/Fashion%202.mp4", "assets/videos/Fashion%203.mp4", "assets/videos/Fashion%204.mp4"]}, {"key": "automotive", "name": "Automotive", "group": "brands", "files": ["assets/videos/automotive-1.mp4", "assets/videos/automotive-2.mp4", "assets/videos/automotive-3.mp4"]}, {"key": "travel", "name": "Travel", "group": "brands", "files": ["assets/videos/Travel%201.mp4", "assets/videos/Travel%202.mp4"]}, {"key": "celebrity-work", "name": "Celebrity Work", "group": "brands", "files": ["assets/videos/Celebrity%20Work%201.mp4", "assets/videos/Celebrity%20Work%202.mp4", "assets/videos/Celebrity%20Work%203.mp4"]}, {"key": "corporate", "name": "Corporate", "group": "brands", "files": ["assets/videos/Corporate%201.mp4", "assets/videos/Corporate%202.mp4", "assets/videos/Corporate%203.mp4"]}]}</script>
 <script type="application/json" id="ish-intro-manifest">{"landscape": ["assets/videos/LOGO%20Animation%20-%20Landscape.mp4", "assets/videos/LOGO%20Animation%20-Landscape.mp4"], "vertical": ["assets/videos/LOGO%20Animation%20-Vertical%20.mp4", "assets/videos/LOGO%20Animation%20-Vertical.mp4", "assets/videos/LOGO%20Animation%20-%20Vertical%20.mp4", "assets/videos/LOGO%20Animation%20-%20Vertical.mp4"]}</script>
@@ -3026,27 +3040,38 @@ const lanes=[];
 function makeLane(kind,trackId){
  const track=document.getElementById(trackId),block=track.closest('.work-block'),nav=block.querySelector('.nested-sector-nav');
  const prev=block.querySelector('[data-prev]'),next=block.querySelector('[data-next]'),filters=[...block.querySelectorAll('[data-filter-target]')];
- const videoLane=kind==='videos'; let group='spaces',active=0,cards=[],manualPause=false,queued=false,gesture=null,suppress=false;
+ const videoLane=kind==='videos'; let group='spaces',active=0,cards=[],manualPause=false,queued=false,gesture=null,touchGesture=null,suppressUntil=0,lookahead=null;
+ const touchDevice=matchMedia('(any-pointer: coarse)').matches;
+ const connection=navigator.connection;const slow=saveData||!!(connection&&/^(slow-2g|2g)$/.test(connection.effectiveType||''));
+ const imageWarm=new Set();
  track.classList.add('nested-track'); track.setAttribute('aria-roledescription','carousel');track.tabIndex=0;
  function visible(c){const r=c.root.getBoundingClientRect(),t=track.getBoundingClientRect();return r.width>0&&r.height>0&&Math.min(r.right,t.right,innerWidth)-Math.max(r.left,t.left,0)>Math.min(40,r.width*.25)&&Math.min(r.bottom,innerHeight)-Math.max(r.top,0)>Math.min(90,r.height*.25);}
- function pause(c){if(c.media&&videoLane){c.media.pause();c.media.muted=true;sync(c);}}
+ function pause(c){if(c.media&&videoLane){if(!c.media.paused||c.playPending)c.media.pause();if(!c.media.muted)c.media.muted=true;}}
  function sync(c){if(!videoLane||!c.media)return;const v=c.media; c.play.innerHTML=svg(v.paused?'play':'pause');c.play.setAttribute('aria-label',v.paused?'Play video':'Pause video');c.play.title=v.paused?'Play video':'Pause video';c.sound.innerHTML=svg(v.muted?'muted':'sound');c.sound.setAttribute('aria-label',v.muted?'Enable sound':'Mute video');c.sound.title=v.muted?'Enable sound':'Mute video';}
- function mount(c){if(c.media)return;const file=c.sector.files[c.index];const m=el(videoLane?'video':'img');c.media=m;c.loading.hidden=false;c.error.hidden=true;
+ function mount(c,priority=false){if(c.media){if(!videoLane&&priority)c.media.fetchPriority='high';return;}const file=c.sector.files[c.index];const m=el(videoLane?'video':'img');c.media=m;c.playPending=false;c.autoplayBlocked=false;c.loading.hidden=false;c.error.hidden=true;
   m.setAttribute('aria-label',c.sector.name+' '+(c.index+1));
   const valid=()=>c.media===m;
-  const ready=()=>{if(valid()){c.loading.hidden=true;c.error.hidden=true;}};
-  m.addEventListener('error',()=>{if(valid()){c.loading.hidden=true;c.error.hidden=false;}});
-  if(videoLane){m.muted=true;m.defaultMuted=true;m.loop=true;m.playsInline=true;m.setAttribute('playsinline','');m.setAttribute('webkit-playsinline','');m.preload='metadata';m.addEventListener('loadeddata',ready);m.addEventListener('canplay',ready);['play','pause','volumechange','playing'].forEach(n=>m.addEventListener(n,()=>{if(valid())sync(c);}));m.src=file;}
-  else{m.alt=c.sector.name+' '+(c.index+1)+' portfolio work by ISH Productions';m.decoding='async';m.draggable=false;m.addEventListener('load',ready);m.src=file;}
+  const ready=()=>{if(valid()){const first=!c.loading.hidden;c.loading.hidden=true;c.error.hidden=true;if(first)schedule();}};
+  m.addEventListener('error',()=>{if(valid()){c.loading.hidden=true;c.error.hidden=false;schedule();}});
+  if(videoLane){m.muted=true;m.defaultMuted=true;m.loop=true;m.playsInline=true;m.setAttribute('playsinline','');m.setAttribute('webkit-playsinline','');m.preload=priority?'auto':'metadata';m.addEventListener('loadeddata',ready);m.addEventListener('canplay',ready);m.addEventListener('loadedmetadata',()=>{if(valid())schedule();});['play','pause','volumechange','playing'].forEach(n=>m.addEventListener(n,()=>{if(valid())sync(c);}));m.src=file;}
+  else{m.alt=c.sector.name+' '+(c.index+1)+' portfolio work by ISH Productions';m.decoding='async';m.draggable=false;m.fetchPriority=priority?'high':'low';m.addEventListener('load',ready);m.src=file;}
   c.frame.prepend(m); if(videoLane)sync(c);if(!videoLane&&m.complete&&m.naturalWidth)ready();
  }
  function dispose(c){if(!c.media)return;const m=c.media;c.media=null;if(videoLane){m.pause();m.removeAttribute('src');m.load();}m.remove();}
- function play(c,user){if(!videoLane)return;mount(c);const v=c.media;if(!v||v.error)return;if(user)manualPause=false;else if(manualPause||reduced||saveData||introOpen||document.hidden)return; if(!v.paused)return;v.preload='auto';const p=v.play();if(p&&p.catch)p.catch(()=>{if(c.media===v)sync(c);});}
- function refresh(){queued=false;cards.forEach((c,i)=>{const isVisible=visible(c);if(isVisible){if(!saveData||i===active)mount(c);}if(videoLane&&c.media){const fullscreen=document.fullscreenElement===c.media||c.media.webkitDisplayingFullscreen;if(fullscreen)return;if(i===active&&isVisible&&!introOpen&&!document.hidden){play(c,false);}else pause(c);}});}
+ function play(c,user){if(!videoLane)return;mount(c,true);const v=c.media;if(!v||v.error)return;if(user){manualPause=false;c.autoplayBlocked=false;}else if(manualPause||reduced||saveData||introOpen||document.hidden||c.autoplayBlocked)return;if(!v.paused||c.playPending)return;v.preload='auto';c.playPending=true;const done=()=>{if(c.media===v){c.playPending=false;sync(c);}};try{const p=v.play();if(p&&p.then)p.then(done,err=>{if(c.media===v&&err.name!=='AbortError')c.autoplayBlocked=true;done();});else done();}catch(_){c.autoplayBlocked=true;done();}}
+ function nearTrack(){const r=track.getBoundingClientRect();return r.bottom>-180&&r.top<innerHeight+220;}
+ function warmNext(c){if(videoLane||slow||lookahead||!c.media||!c.media.complete||!c.media.naturalWidth)return;const file=c.sector.files[c.index+1]||(cards[active+1]&&cards[active+1].sector.files[0]);if(!file||imageWarm.has(file))return;imageWarm.add(file);const img=new Image();lookahead=img;img.fetchPriority='low';img.onload=img.onerror=()=>{lookahead=null;};img.src=file;}
+ function refresh(){queued=false;if(introOpen||document.hidden){cards.forEach(c=>{if(videoLane&&c.media)pause(c);});return;}const current=cards[active];if(!current)return;const near=nearTrack();const onScreen=cards.map(visible);if(near)mount(current,true);
+  if(videoLane){cards.forEach((c,i)=>{if(!c.media)return;if(document.fullscreenElement===c.media||c.media.webkitDisplayingFullscreen)return;if(i===active&&onScreen[i])play(c,false);else pause(c);});
+   // Only one non-active preview may begin loading at a time, after the selected video has metadata.
+   if(near&&!slow&&current.media&&(current.media.readyState>=1||current.media.error)){const pending=cards.some((c,i)=>i!==active&&c.media&&c.media.readyState<1&&!c.media.error&&c.media.networkState===2);if(!pending){const preview=cards.find((c,i)=>i!==active&&onScreen[i]&&!c.media);if(preview)mount(preview,false);}}
+  }else if(near){const ready=current.media&&(current.media.complete||current.media.naturalWidth);if(ready&&!slow){const pending=cards.some((c,i)=>i!==active&&c.media&&!c.media.complete);if(!pending){const preview=cards.find((c,i)=>i!==active&&onScreen[i]&&!c.media);if(preview)mount(preview,false);else warmNext(current);}}}
+ }
+
  function schedule(){if(!queued){queued=true;requestAnimationFrame(refresh);}}
  function update(){cards.forEach((c,i)=>{c.root.setAttribute('aria-current',String(i===active));c.jump.setAttribute('aria-current',String(i===active));c.count.textContent=String(c.index+1).padStart(2,'0')+' / '+String(c.sector.files.length).padStart(2,'0');c.segments.forEach((b,j)=>b.setAttribute('aria-current',String(j===c.index)));});const c=cards[active];prev.disabled=!c||(active===0&&c.index===0);next.disabled=!c||(active===cards.length-1&&c.index===c.sector.files.length-1);}
  function ensureVisible(c){const r=c.root.getBoundingClientRect(),t=track.getBoundingClientRect();const pad=parseFloat(getComputedStyle(track).paddingLeft)||0;if(r.left<t.left+pad-3||r.right>t.right-pad+3){const left=track.scrollLeft+r.left-t.left-pad;track.scrollTo({left:Math.max(0,left),behavior:reduced?'auto':'smooth'});}}
- function select(i,j,scroll=true){if(!cards[i])return;const old=cards[active];const c=cards[i];j=Math.max(0,Math.min(c.sector.files.length-1,j));if(old!==c||c.index!==j){if(old)pause(old);manualPause=false;}active=i;if(c.index!==j){dispose(c);c.index=j;c.error.hidden=true;c.loading.hidden=false;}update();if(scroll)ensureVisible(c);if(visible(c))mount(c);schedule();}
+ function select(i,j,scroll=true){if(!cards[i])return;const old=cards[active];const c=cards[i];j=Math.max(0,Math.min(c.sector.files.length-1,j));if(old!==c||c.index!==j){if(old)pause(old);manualPause=false;}active=i;if(c.index!==j){dispose(c);c.index=j;c.error.hidden=true;c.loading.hidden=false;}update();if(scroll)ensureVisible(c);if(nearTrack()&&!introOpen&&!document.hidden)mount(c,true);schedule();}
  function step(dir,from=active){const c=cards[from];if(!c)return;const target=c.index+dir;if(target>=0&&target<c.sector.files.length)select(from,target);else if(cards[from+dir])select(from+dir,dir>0?0:cards[from+dir].sector.files.length-1);else select(from,c.index);}
  function build(sector,i){const root=el('article',(videoLane?'reel-card':'work-card')+' nested-card');root.dataset.subcategory=sector.key;root.dataset.group=sector.group;root.setAttribute('aria-label',sector.name+' gallery');root.tabIndex=0;
   const header=el('div','nested-header'),title=el('h4','nested-title',sector.name),count=el('div','nested-count');count.setAttribute('aria-live','polite');header.append(title,count);
@@ -3061,15 +3086,23 @@ function makeLane(kind,trackId){
   }
   sector.files.forEach((_,j)=>{const b=button('',sector.name+' '+(j+1)+' of '+sector.files.length);b.addEventListener('click',()=>select(i,j));c.segments.push(b);progress.append(b);});foot.append(progress);root.append(header,frame,foot);
   retry.addEventListener('click',()=>{dispose(c);mount(c);if(i===active)play(c,true);});jump.addEventListener('click',()=>select(i,0));
-  root.addEventListener('click',e=>{if(suppress||e.target.closest('button'))return;select(i,c.index,false);});
+  root.addEventListener('click',e=>{if(Date.now()<suppressUntil||e.target.closest('button'))return;select(i,c.index,false);});
   return c;
  }
- function filter(g){cards.forEach(dispose);group=g;active=0;manualPause=false;track.replaceChildren();nav.replaceChildren();cards=manifest[kind].filter(s=>s.group===g).map(build);cards.forEach(c=>track.append(c.root));filters.forEach(b=>{const on=b.dataset.sector===g;b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',String(on));});track.scrollLeft=0;update();schedule();}
+ function filter(g){gesture=null;touchGesture=null;track.classList.remove('is-dragging');cards.forEach(dispose);group=g;active=0;manualPause=false;track.replaceChildren();nav.replaceChildren();cards=manifest[kind].filter(s=>s.group===g).map(build);cards.forEach(c=>track.append(c.root));filters.forEach(b=>{const on=b.dataset.sector===g;b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',String(on));});track.scrollLeft=0;update();schedule();}
  prev.addEventListener('click',()=>step(-1));next.addEventListener('click',()=>step(1));filters.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.sector)));
  track.addEventListener('keydown',e=>{if(e.target.closest('button')||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();if(e.key==='Home')select(0,0);else if(e.key==='End'){const i=cards.length-1;select(i,cards[i].sector.files.length-1);}else step(e.key==='ArrowRight'?1:-1);});
- track.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0||e.target.closest('button'))return;const i=cards.findIndex(c=>c.root.contains(e.target));if(i<0)return;gesture={id:e.pointerId,x:e.clientX,y:e.clientY,i};});
- track.addEventListener('pointermove',e=>{if(!gesture||e.pointerId!==gesture.id)return;const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.3){track.classList.add('is-dragging');if(e.pointerType==='mouse'&&!track.hasPointerCapture(e.pointerId))try{track.setPointerCapture(e.pointerId);}catch(_){} }});
- track.addEventListener('pointerup',e=>{if(!gesture||e.pointerId!==gesture.id)return;const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y,i=gesture.i;gesture=null;track.classList.remove('is-dragging');if(Math.abs(dx)>36&&Math.abs(dx)>Math.abs(dy)*1.25){suppress=true;step(dx<0?1:-1,i);setTimeout(()=>suppress=false,350);}});
+ // Touch Events are deliberately separate from mouse Pointer Events. Safari can cancel
+ // a touch pointer when it claims a gesture; explicit non-passive touchmove owns horizontal motion only.
+ const hit=e=>cards.findIndex(c=>c.root.contains(e.target));
+ function finishSwipe(dx,dy,i){if(Math.abs(dx)>=32&&Math.abs(dx)>Math.abs(dy)*1.2){suppressUntil=Date.now()+450;step(dx<0?1:-1,i);return true;}return false;}
+ track.addEventListener('touchstart',e=>{touchGesture=null;if(e.touches.length!==1||e.target.closest('button'))return;const i=hit(e);if(i<0)return;const t=e.touches[0];touchGesture={id:t.identifier,x:t.clientX,y:t.clientY,i,axis:null};},{passive:true});
+ track.addEventListener('touchmove',e=>{const g=touchGesture;if(!g)return;if(e.touches.length!==1){touchGesture=null;return;}const t=Array.from(e.touches).find(t=>t.identifier===g.id);if(!t)return;const dx=t.clientX-g.x,dy=t.clientY-g.y;if(!g.axis&&Math.max(Math.abs(dx),Math.abs(dy))>=9)g.axis=Math.abs(dx)>Math.abs(dy)*1.2?'x':'y';if(g.axis==='x'&&e.cancelable)e.preventDefault();},{passive:false});
+ track.addEventListener('touchend',e=>{const g=touchGesture;if(!g)return;const t=Array.from(e.changedTouches).find(t=>t.identifier===g.id);if(!t)return;touchGesture=null;if(g.axis!=='y'&&finishSwipe(t.clientX-g.x,t.clientY-g.y,g.i)&&e.cancelable)e.preventDefault();},{passive:false});
+ track.addEventListener('touchcancel',()=>{touchGesture=null;},{passive:true});
+ track.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'||!e.isPrimary||e.button!==0||e.target.closest('button'))return;const i=hit(e);if(i<0)return;gesture={id:e.pointerId,x:e.clientX,y:e.clientY,i};});
+ track.addEventListener('pointermove',e=>{if(!gesture||e.pointerId!==gesture.id)return;const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.3){track.classList.add('is-dragging');if(!track.hasPointerCapture(e.pointerId))try{track.setPointerCapture(e.pointerId);}catch(_){} }});
+ track.addEventListener('pointerup',e=>{if(!gesture||e.pointerId!==gesture.id)return;const g=gesture;gesture=null;track.classList.remove('is-dragging');finishSwipe(e.clientX-g.x,e.clientY-g.y,g.i);});
  track.addEventListener('pointercancel',()=>{gesture=null;track.classList.remove('is-dragging');});track.addEventListener('dragstart',e=>e.preventDefault());
  track.addEventListener('scroll',schedule,{passive:true});window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule,{passive:true});document.addEventListener('visibilitychange',schedule);document.addEventListener('fullscreenchange',schedule);
  if('IntersectionObserver' in window){const ob=new IntersectionObserver(schedule,{threshold:[0,.15,.5]});ob.observe(track);}
